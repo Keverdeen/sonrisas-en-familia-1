@@ -1,0 +1,19 @@
+# Current work
+- [x] Establish the reusable Spanish landing-page design system.
+- [x] Add the original clinic logo and optimized family photograph.
+- [x] Create and check the header, hero, and two Bento cards on desktop and mobile.
+- [x] Check shared pending booking action and mobile menu.
+- [x] Add the $150 package section and the prevention section with the clinic photo.
+- [x] Add and verify the original transparent insurance logos and accessible scrolling strip.
+- [x] Add the six-benefit section below the prevention section.
+- [x] Add the insurance coverage section below the six benefits.
+- [x] Add the Kensington location section with the original collage.
+- [x] Add the third-location section with the two clinic photographs.
+- [x] Add and verify the final booking section with clinic contact details.
+- [x] Apply and verify the global refinements (hover states, spacing, navigation, consistency).
+- [x] Add the appointment form window and the thank-you page, and check both.
+- [x] Optimize all photos and logos as local WebP files.
+- [x] Add the Privacy Policy page and its links in the footer and the appointment window.
+- [x] Add the Terms and Conditions page and its links in the footer and the appointment window.
+- [x] Add and verify the inline appointment form with independent popup and inline embeds.
+- [ ] Set the form's after-submit redirect to /thank-you in GoHighLevel — waiting for the user, once the domain is confirmed.
